@@ -47,7 +47,11 @@ In the Testing page, create detailed steps to test your application. The tests s
 
 ### A domain object related to another domain object, e.g., add a song to a playlist, an order that contains several products, a recipe that contains several ingredients, etc.
 
-[TO DO]
+- Log in as any user
+- Navigate to the search page
+- Search for any domain object by it's name
+- Click "Say Hi!" on their listing
+- View their list of posts
 
 ### An admin creates a user
 
