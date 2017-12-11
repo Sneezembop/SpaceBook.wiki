@@ -61,7 +61,10 @@ In the Testing page, create detailed steps to test your application. The tests s
 
 ### An admin lists all users
 
-[TO DO]
+- Log in as an admin
+- From the profile page click on the 'Find All Users' button
+- Navigate to list of all users, shows by their username
+- Click on user's username to go to their profile page
 
 ### An admin edits/updates a particular user
 
