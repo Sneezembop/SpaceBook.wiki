@@ -93,3 +93,4 @@ In the Testing page, create detailed steps to test your application. The tests s
 - After clicking on this button, depending on the user type, you will have access to create certain content
 - After filling out the necessary form, and pressing 'Create', the object will be created
 - You can navigate back to profile and then press 'Search' and query for the object you just created
+- Additional Test for Domain Object Publication that isn't otherwise very easily seen in our project: University's can make publications. Make one. Click Search. Search for the publication by the name you gave it through our Search. It should now appear in searches and allow you to travel to the url where you have linked a publication. 
