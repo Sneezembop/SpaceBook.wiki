@@ -86,7 +86,7 @@ In the Testing page, create detailed steps to test your application. The tests s
 - From the profile page select the 'edit' button
 - Select Delete at the bottom
 
-## Different Functionalities for different users
+### Different Functionalities for different users
 - Login as any user
 - If you login as an Admin, University, Professional, or Organization, on your profile page, you will see a button 'Contribute Content'
 - Amateur users cannot and do not have access to this button
