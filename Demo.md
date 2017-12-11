@@ -1,3 +1,3 @@
 ## Demo Video
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Hwpa7lyt8lU" frameborder="0" gesture="media" allow="encrypted-media" allowfullscreen></iframe>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Hwpa7lyt8lU/0.jpg)](https://www.youtube.com/watch?v=Hwpa7lyt8lU)
